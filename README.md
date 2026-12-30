@@ -1,12 +1,12 @@
-# tetherra1n
+# Tetherra1n
 
-A boot menu with a DFU helper for tethered iPhones. Experimental.
+A boot menu with a DFU helper for tethered iPhones.
 
-This project was made with help from Claude (AI).
+This project was assisted with Claude (AI).
 
 ## Platforms
 
-Made for **Linux and macOS**. macOS support has not been tested yet. Windows is not supported.
+Made for **Linux and macOS**. Windows is not supported.
 
 ## Options
 
